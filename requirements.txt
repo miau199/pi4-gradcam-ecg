@@ -1,0 +1,13 @@
+# Versiones exactas: se congelan con `pip freeze` al terminar el piloto
+wfdb>=4.1
+numpy
+pandas
+scipy
+matplotlib
+pyyaml
+awscli
+# A partir del notebook 02
+torch
+captum
+scikit-learn
+neurokit2
